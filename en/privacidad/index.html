@@ -70,7 +70,7 @@
 
         <article class="legal__body">
           <h1>Schedio's Privacy Policy</h1>
-          <p class="legal__updated">Last updated: October 13, 2026</p>
+          <p class="legal__updated">Last updated: December 2, 2026</p>
 
           <div class="note-card">
             <p style="margin: 0">
@@ -112,7 +112,9 @@
               years old. Spanish law (Article 7 of the LOPD-GDD) allows anyone over 14 to give
               their own consent for the processing of their personal data, so we don't ask for
               parental or guardian consent to use the app. <strong>If you're under 14, you
-              shouldn't sign up for Schedio.</strong>
+              can't sign up for Schedio.</strong> That's why, if you're in ESO (Spanish secondary
+              school), we ask for your year of birth when you start; if you're under 14, the app
+              won't let you continue and deletes the account and anything you entered.
             </p>
           </section>
 
@@ -158,6 +160,11 @@
                   <td data-label="What for">Calculating your average and prioritizing what to study. The numbers you try in the PAU calculator are not saved</td>
                 </tr>
                 <tr>
+                  <td data-label="Data">Year of birth (and month, only if you turn 14 this year)</td>
+                  <td data-label="Where it comes from">Initial onboarding, only if you are in ESO</td>
+                  <td data-label="What for">Checking the minimum age of 14. Once saved, it can't be changed from the app</td>
+                </tr>
+                <tr>
                   <td data-label="Data">How you heard about Schedio</td>
                   <td data-label="Where it comes from">Optional question during sign-up</td>
                   <td data-label="What for">Knowing which channels work so we can reach more people. You can skip it</td>
@@ -176,6 +183,26 @@
                   <td data-label="Data">Files you upload to the Mochila (notes, images, documents)</td>
                   <td data-label="Where it comes from">Manual upload from the app</td>
                   <td data-label="What for">Storing them so they're available to you in the app</td>
+                </tr>
+                <tr>
+                  <td data-label="Data">Messages you write to Dio (the Schedio Prime assistant)</td>
+                  <td data-label="Where it comes from">What you write in your conversation with Dio</td>
+                  <td data-label="What for">Replying to you and explaining the topics you choose. Your conversations (past ones too) are stored only on your phone and you can delete them whenever you want; the server receives the latest messages and a summary of your course, without your name, email, or school</td>
+                </tr>
+                <tr>
+                  <td data-label="Data">Dio error reports: the reply you report and the question that led to it</td>
+                  <td data-label="Where it comes from">Only when you tap "Report an error" under a reply</td>
+                  <td data-label="What for">Reviewing the mistake and improving Dio. It's stored on our server, linked to your account</td>
+                </tr>
+                <tr>
+                  <td data-label="Data">Photo of your exam calendar</td>
+                  <td data-label="Where it comes from">You take it with the "Calendar photo" feature</td>
+                  <td data-label="What for">Reading the dates and suggesting the exams. The photo isn't stored: it's deleted as soon as it's read</td>
+                </tr>
+                <tr>
+                  <td data-label="Data">App usage: which key screens you open and which actions you take (signing up, finishing onboarding, creating an exam, finishing a session, viewing Prime, sharing)</td>
+                  <td data-label="Where it comes from">Automatically while you use the app</td>
+                  <td data-label="What for">Knowing which parts of the app work and where people drop off, so we can improve them. It's linked to your account, without your name, email, or anything you write</td>
                 </tr>
                 <tr>
                   <td data-label="Data">Purchase/subscription history (Schedio Prime)</td>
@@ -229,9 +256,10 @@
               <div>
                 <strong class="term">Consent</strong>
                 <p>
-                  For AI-generated recommendations and for push notifications (explicitly
-                  requested when you accept the permission, and you can withdraw it anytime from
-                  your device or app settings).
+                  For using Dio and the calendar photo (something is only sent when you write a
+                  message or take the photo) and for push notifications (explicitly requested
+                  when you accept the permission, and you can withdraw it anytime from your device
+                  or app settings).
                 </p>
               </div>
               <div>
@@ -239,9 +267,15 @@
                 <p>
                   Minimum security measures and abuse prevention (for example, limiting login
                   attempts), diagnosing technical failures (Crashlytics), and the operation and
-                  security of the website, including processing the IP address of its visitors, and
-                  aggregate measurement of website visits.
+                  security of the website, including processing the IP address of its visitors,
+                  aggregate measurement of website visits, and measuring app usage to improve it,
+                  with no advertising or commercial profiling. You can object by writing to
+                  <a href="mailto:schedio.contacto@gmail.com">schedio.contacto@gmail.com</a>.
                 </p>
+              </div>
+              <div>
+                <strong class="term">Legal obligation</strong>
+                <p>Checking the minimum age of 14 (Article 7 of the LOPD-GDD).</p>
               </div>
             </div>
           </section>
@@ -281,11 +315,17 @@
                 </p>
               </div>
               <div>
-                <strong class="term">Google Gemini API</strong>
+                <strong class="term">Anthropic (Claude API)</strong>
                 <p>
-                  When you use the AI recommendations, your name and academic profile (subjects,
-                  grades, upcoming exams, study patterns) are sent to this Google API to generate
-                  the recommendation text. Your email, password, and Mochila files are not sent.
+                  When you write to Dio or take a photo of your calendar, Anthropic's AI receives
+                  your latest messages with Dio and a summary of your course (level, year, streak,
+                  minutes studied, your average grades, upcoming exams with their topics, how you rate
+                  each topic and whether you're on track for each exam, and your plan) and, if you
+                  study a topic with Dio, the name of that topic; or the photo
+                  and the names of your subjects. Your name, email, school, password, and Mochila
+                  files are not sent. Anthropic doesn't use this data to train its models and only
+                  keeps it for the limited time set by its policy for API customers. If you don't
+                  use Dio or the photo, nothing is sent.
                 </p>
               </div>
               <div>
@@ -304,7 +344,7 @@
               </div>
             </div>
             <p>
-              Since Google (Firebase, Gemini), Cloudflare, GitHub and RevenueCat are companies based outside the
+              Since Google (Firebase), Anthropic, Cloudflare, GitHub and RevenueCat are companies based outside the
               European Union, these transfers are carried out under the safeguards provided by
               the GDPR (standard contractual clauses or other equivalent mechanisms each provider
               has published).
@@ -315,7 +355,10 @@
             <h2><span class="num">06</span> How long we keep your data</h2>
             <p>
               We keep your data while your account is active. If you delete your account, your
-              profile, subjects, exams, sessions, streaks, and Mochila files are deleted. A
+              profile, subjects, exams, sessions, streaks, Mochila files, app usage records, and any
+              Dio error reports you sent are deleted. Your conversations with Dio are only on
+              your phone: they're deleted when you delete your account from the app or uninstall
+              it. A
               minimal set of records (for example, those needed to justify a purchase already
               made) may be kept for as long as required by applicable tax or commercial
               regulations.
@@ -334,8 +377,8 @@
             <div class="method-card">
               <strong>From the app</strong>
               <p>
-                Settings → Delete account, if you signed up with email and password. Deletion is
-                immediate and can't be undone.
+                Settings → Delete account. We ask for your password or for you to confirm with
+                Google. Deletion is immediate and can't be undone.
               </p>
             </div>
 
@@ -345,14 +388,12 @@
                 Write to <a href="mailto:schedio.contacto@gmail.com">schedio.contacto@gmail.com</a>
                 requesting the deletion of your account and your data, from the same email you
                 signed up with. We handle it within 30 days at most and confirm once it's done.
-                This is also the only option currently available for accounts registered with
-                Google, since in-app deletion doesn't support that case yet.
               </p>
             </div>
 
             <p>
               In both cases, this permanently deletes: your profile, subjects, exams, study
-              sessions, streaks, Mochila files, and your access account.
+              sessions, streaks, Mochila files, app usage records, and your access account.
               <a href="/en/eliminar-cuenta">See the full process</a>.
             </p>
           </section>
